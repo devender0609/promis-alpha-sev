@@ -1,0 +1,78 @@
+{
+  "built_at": "Fri Aug 22 17:19:41 2025",
+  "method": "static_affine",
+  "alpha": 0.9,
+  "note": "Static per-domain calibration after user-reported mean residuals (ours higher): offset_new = offset_old \u2212 residual_mean.",
+  "domains": {
+    "Physical Function": {
+      "offset": -29.0,
+      "alpha": 0.88,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 3.0
+        },
+        {
+          "x": 70,
+          "y": 39.0
+        }
+      ]
+    },
+    "Pain Interference": {
+      "offset": 4.6,
+      "alpha": 0.89,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 36.6
+        },
+        {
+          "x": 70,
+          "y": 72.6
+        }
+      ]
+    },
+    "Ability to Participate in Social Roles": {
+      "offset": -20.3,
+      "alpha": 0.88,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 11.7
+        },
+        {
+          "x": 70,
+          "y": 47.7
+        }
+      ]
+    },
+    "Anxiety": {
+      "offset": 0.0,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    },
+    "Depression": {
+      "offset": 0.0,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    }
+  }
+}
